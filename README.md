@@ -1,7 +1,7 @@
 basic_salary=float(input("Enter basic salary: "))
-float hra=(20/100)*basic_salary
-float da=(10/100)*basic_salary
+hra=(20/100)*basic_salary
+da=(10/100)*basic_salary
 total=basic_salary+da+hra
-float tax=(5/100)*total
-float net=total-tax
+tax=(5/100)*total
+net=total-tax
 printf("net salary: ",net)
